@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10T08:15:00.014471-05:00",
+  "last_updated": "2026-12-10T19:00:00.019886-05:00",
   "hero": {
-    "trading_bots_paper": 930,
+    "trading_bots_paper": 929,
     "strategies_discovered": 1759,
     "auto_deployed_bots": 973,
     "candles": "299M",
@@ -12,7 +12,7 @@
     "bot_types": 7,
     "hierarchy_tiers": 5,
     "engine_bots_live": 2,
-    "trading_bots": 930,
+    "trading_bots": 929,
     "build_phases": 7
   },
   "architecture": {
@@ -64,7 +64,7 @@
     "low_severity": 0,
     "known_cves": 1,
     "affected_packages": 1,
-    "bots_scanned": 932,
+    "bots_scanned": 931,
     "tables_secured": 152,
     "security_migrations": 258,
     "last_scan": "2026-12-10T07:46:50.359808-05:00",
