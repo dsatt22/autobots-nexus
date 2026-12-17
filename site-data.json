@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T19:00:00.027569-05:00",
+  "last_updated": "2026-12-17T08:15:00.020225-05:00",
   "hero": {
     "trading_bots_paper": 929,
     "strategies_discovered": 1759,
@@ -67,7 +67,7 @@
     "bots_scanned": 931,
     "tables_secured": 152,
     "security_migrations": 260,
-    "last_scan": "2026-12-16T07:46:37.084321-05:00",
+    "last_scan": "2026-12-17T07:46:41.673190-05:00",
     "packages_scanned": 300,
     "gitleaks_findings_count": 0,
     "accepted_cves": 22,
