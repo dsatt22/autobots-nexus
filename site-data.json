@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T19:00:00.021996-05:00",
+  "last_updated": "2026-12-23T08:15:00.023520-05:00",
   "hero": {
     "trading_bots_paper": 929,
     "strategies_discovered": 1759,
@@ -57,20 +57,20 @@
     "secrets_leaked": 0,
     "secret_detection_pct": 100,
     "code_analysis_pct": 100,
-    "dependency_audit_pct": 92,
+    "dependency_audit_pct": 96,
     "bot_protections_pct": 100,
     "database_safety_pct": 100,
     "medium_severity": 0,
     "low_severity": 0,
-    "known_cves": 2,
-    "affected_packages": 2,
+    "known_cves": 1,
+    "affected_packages": 1,
     "bots_scanned": 931,
     "tables_secured": 152,
     "security_migrations": 260,
-    "last_scan": "2026-12-22T07:46:34.787600-05:00",
-    "packages_scanned": 300,
+    "last_scan": "2026-12-23T07:46:41.132777-05:00",
+    "packages_scanned": 305,
     "gitleaks_findings_count": 0,
-    "accepted_cves": 22,
+    "accepted_cves": 23,
     "envs_scanned": 2
   },
   "roadmap": {
